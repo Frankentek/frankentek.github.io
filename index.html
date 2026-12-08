@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frankentek</title>
+<meta name="claude:search" content="A one-page notice for the Frankentek website saying the Frankentek companies have closed and where former customers can now get service. Former residential customers are given a phone number for service, and a second card points yacht visitors to yachtsecurity.com, where TESS is the exclusive distributor of Frankentek Security Systems. It looks like a clean, calm notice with two large cards.">
+<meta name="description" content="Frankentek, Inc. and Frankentek Residential Systems, LLC have closed. Residential service: call (609) 654-6888. Frankentek Security Systems for yachts: visit yachtsecurity.com.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;800&family=Red+Hat+Text:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, courteous closing notice; no sales pitch.
+   IDEA: the "we've moved" sign on a shop door, two arrows pointing customers onward.
+   PICTURE: two large signpost cards, residential (house) and yacht (hull), each with one clear action.
+   COLOUR and TYPE: deep navy ground, white cards, one teal accent; Red Hat Display + Red Hat Text.
+   LAYOUT: short heading band, two cards side by side, stacking below 720px; small footer. */
+:root{color-scheme:light dark;--bg:light-dark(#0b1433,#070d22);--card:light-dark(#ffffff,#121c3d);--ink:light-dark(#0b1433,#eef1fa);--mute:light-dark(#4a5578,#a9b3d1);--on:#eef1fa;--acc:light-dark(#1f8f94,#4fc1c6);--line:light-dark(#dfe3ee,#24305a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--on);font:17px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}
+h1,h2{font-family:"Red Hat Display",system-ui,sans-serif;text-wrap:balance;margin:0}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:clamp(36px,6vw,80px) max(5vw,18px) clamp(24px,3vw,40px);max-width:1180px;margin:0 auto;width:100%}
+.brand{font:800 clamp(34px,6vw,52px)/1.05 "Red Hat Display",sans-serif;letter-spacing:-.01em}
+.lede{margin:14px 0 0;max-width:62ch;color:#c9d1ea;font-size:clamp(17px,2vw,19px)}
+</style>
+<header class="top">
+  <h1 class="brand">Frankentek</h1>
+  <p class="lede">Frankentek, Inc. and Frankentek Residential Systems, LLC have closed. Thank you to all our clients for your trust over the years. Here's where to go now.</p>
+</header>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,28px);padding:0 max(5vw,18px) clamp(36px,5vw,64px);max-width:1180px;margin:0 auto;width:100%;flex:1}
+.card{background:var(--card);color:var(--ink);border-radius:18px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:14px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.card svg{width:100%;height:auto;max-height:150px;display:block}
+.card h2{font-size:clamp(24px,3vw,30px);line-height:1.1}
+.card p{margin:0;color:var(--mute)}
+.act{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 20px;border-radius:12px;background:var(--acc);color:#fff;font:500 18px/1.2 "Red Hat Display",sans-serif;text-decoration:none;white-space:nowrap;transition:filter .15s}
+.act:hover{filter:brightness(1.08)}
+.act:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(max-width:720px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="cards">
+
+  <section class="card" aria-labelledby="res">
+    <svg viewBox="0 0 320 140" aria-hidden="true">
+      <rect x="0" y="118" width="320" height="22" rx="4" fill="var(--line)"/>
+      <path d="M100 70 L160 28 L220 70 Z" fill="var(--acc)"/>
+      <path d="M160 28 L220 70 L210 70 L160 36 Z" fill="#000" opacity=".12"/>
+      <rect x="110" y="68" width="100" height="52" fill="var(--ink)" opacity=".9"/>
+      <rect x="150" y="88" width="22" height="32" rx="2" fill="var(--acc)"/>
+      <rect x="122" y="80" width="18" height="16" rx="2" fill="#f7e463"/>
+      <rect x="182" y="80" width="18" height="16" rx="2" fill="#f7e463"/>
+    </svg>
+    <h2 id="res">Residential customers</h2>
+    <p>Service and support for existing Frankentek home systems (audio, video, lighting control, networking, security and automation) is now handled by another local company. Call the Frankentek number and you'll be connected.</p>
+    <a class="act" href="tel:+16096546888">Call (609) 654-6888</a>
+  </section>
+
+  <section class="card" aria-labelledby="yacht">
+    <svg viewBox="0 0 320 140" aria-hidden="true">
+      <path d="M0 122 Q40 112 80 122 T160 122 T240 122 T320 122 V140 H0 Z" fill="var(--acc)" opacity=".35"/>
+      <path d="M58 92 H262 L236 120 H82 Z" fill="var(--ink)" opacity=".9"/>
+      <path d="M96 92 L120 66 H214 L234 92 Z" fill="var(--line)"/>
+      <path d="M130 66 L146 48 H196 L208 66 Z" fill="var(--ink)" opacity=".75"/>
+      <rect x="128" y="74" width="80" height="8" rx="2" fill="var(--acc)"/>
+      <line x1="171" y1="48" x2="171" y2="26" stroke="var(--ink)" stroke-width="3"/>
+      <circle cx="171" cy="24" r="5" fill="var(--acc)"/>
+    </svg>
+    <h2 id="yacht">Frankentek Security Systems for yachts</h2>
+    <p>As of 2026, TESS is the worldwide exclusive distributor of Frankentek Security Systems and provides service and support for existing Frankentek yacht security installations.</p>
+    <a class="act" href="https://yachtsecurity.com">Go to yachtsecurity.com →</a>
+  </section>
+
+</main>
+
+<style>
+.foot{padding:20px max(5vw,18px) 28px;max-width:1180px;margin:0 auto;width:100%;color:#a9b3d1;font-size:14px}.foot p{margin:0 0 8px;max-width:80ch}
+</style>
+<footer class="foot"><p class="copy">© Frankentek</p></footer>
+
+<script>{const y=new Date().getFullYear();document.querySelector('.foot .copy').textContent='© '+y+' Frankentek';}</script>
+</body>
+</html>
